@@ -46,6 +46,8 @@ Para atualizar regressões visuais versionadas:
 npm.cmd run test:e2e:update
 npm.cmd run test:e2e:report
 
+```
+
 ## Auditoria Lighthouse
 
 ```powershell
@@ -57,4 +59,3 @@ São feitas três medições por página e perfil usando o cenário `success`. O
 ## Deploy
 
 O projeto está preparado para Vercel. O `vercel.json` reescreve as rotas para `index.html`, permitindo refresh direto; configure `VITE_ENABLE_MSW=true` no provedor. O build é `npm.cmd run build` e a saída é `dist/`. A URL pública depende da conta/projeto de hospedagem escolhido.
-```
