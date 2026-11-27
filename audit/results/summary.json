@@ -1,0 +1,288 @@
+{
+  "generatedAt": "2026-11-27T16:25:30.553Z",
+  "settings": {
+    "tool": "lighthouse",
+    "toolVersion": "13.6.0",
+    "urlBase": "http://127.0.0.1:4173",
+    "pages": {
+      "home": "/",
+      "detail": "/detail?id=042"
+    },
+    "profiles": {
+      "desktop": {
+        "preset": "desktop",
+        "viewport": "1440x900"
+      },
+      "mobile": {
+        "formFactor": "mobile",
+        "screen": "390x844",
+        "deviceScaleFactor": 2
+      }
+    },
+    "runsPerCombination": 3,
+    "categories": [
+      "performance",
+      "accessibility",
+      "best-practices",
+      "seo"
+    ],
+    "mockScenario": "success",
+    "buildCommand": "npm.cmd run build",
+    "serverCommand": "npm.cmd run preview -- --host 127.0.0.1 --port 4173"
+  },
+  "environment": {
+    "node": "v24.12.0",
+    "platform": "win32",
+    "chrome": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  "combinations": {
+    "home/desktop": {
+      "categories": {
+        "performance": {
+          "runs": [
+            97,
+            97,
+            97
+          ],
+          "median": 97
+        },
+        "accessibility": {
+          "runs": [
+            91,
+            91,
+            91
+          ],
+          "median": 91
+        },
+        "best-practices": {
+          "runs": [
+            96,
+            96,
+            96
+          ],
+          "median": 96
+        },
+        "seo": {
+          "runs": [
+            75,
+            75,
+            75
+          ],
+          "median": 75
+        }
+      },
+      "metrics": {
+        "LCP": {
+          "runs": [
+            1242.5832,
+            1239.5212499999998,
+            1255.3037
+          ],
+          "median": 1242.5832
+        },
+        "CLS": {
+          "runs": [
+            0.01158742654706797,
+            0.05041274928814251,
+            0.00863406423923035
+          ],
+          "median": 0.01158742654706797
+        },
+        "TBT": {
+          "runs": [
+            0,
+            0,
+            0
+          ],
+          "median": 0
+        }
+      }
+    },
+    "home/mobile": {
+      "categories": {
+        "performance": {
+          "runs": [
+            80,
+            76,
+            80
+          ],
+          "median": 80
+        },
+        "accessibility": {
+          "runs": [
+            84,
+            84,
+            84
+          ],
+          "median": 84
+        },
+        "best-practices": {
+          "runs": [
+            96,
+            96,
+            96
+          ],
+          "median": 96
+        },
+        "seo": {
+          "runs": [
+            75,
+            75,
+            75
+          ],
+          "median": 75
+        }
+      },
+      "metrics": {
+        "LCP": {
+          "runs": [
+            4066.1646499999997,
+            4197.46185,
+            4119.1362
+          ],
+          "median": 4119.1362
+        },
+        "CLS": {
+          "runs": [
+            0,
+            0,
+            0
+          ],
+          "median": 0
+        },
+        "TBT": {
+          "runs": [
+            285,
+            380,
+            293.5
+          ],
+          "median": 293.5
+        }
+      }
+    },
+    "detail/desktop": {
+      "categories": {
+        "performance": {
+          "runs": [
+            100,
+            100,
+            100
+          ],
+          "median": 100
+        },
+        "accessibility": {
+          "runs": [
+            96,
+            96,
+            96
+          ],
+          "median": 96
+        },
+        "best-practices": {
+          "runs": [
+            96,
+            96,
+            96
+          ],
+          "median": 96
+        },
+        "seo": {
+          "runs": [
+            82,
+            82,
+            82
+          ],
+          "median": 82
+        }
+      },
+      "metrics": {
+        "LCP": {
+          "runs": [
+            539.4125,
+            570.9409,
+            559.8325
+          ],
+          "median": 559.8325
+        },
+        "CLS": {
+          "runs": [
+            0.00001678350796291432,
+            0.00001678350796291432,
+            0.00001678350796291432
+          ],
+          "median": 0.00001678350796291432
+        },
+        "TBT": {
+          "runs": [
+            0,
+            0,
+            1.0000000000000568
+          ],
+          "median": 0
+        }
+      }
+    },
+    "detail/mobile": {
+      "categories": {
+        "performance": {
+          "runs": [
+            90,
+            92,
+            83
+          ],
+          "median": 90
+        },
+        "accessibility": {
+          "runs": [
+            96,
+            96,
+            96
+          ],
+          "median": 96
+        },
+        "best-practices": {
+          "runs": [
+            96,
+            96,
+            96
+          ],
+          "median": 96
+        },
+        "seo": {
+          "runs": [
+            82,
+            82,
+            82
+          ],
+          "median": 82
+        }
+      },
+      "metrics": {
+        "LCP": {
+          "runs": [
+            1553.2933000000003,
+            1587.8999,
+            1550.4185000000002
+          ],
+          "median": 1553.2933000000003
+        },
+        "CLS": {
+          "runs": [
+            0,
+            0,
+            0
+          ],
+          "median": 0
+        },
+        "TBT": {
+          "runs": [
+            397,
+            323,
+            633.5
+          ],
+          "median": 397
+        }
+      }
+    }
+  }
+}

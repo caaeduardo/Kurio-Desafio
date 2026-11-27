@@ -1,0 +1,18 @@
+{
+  "tool": "lighthouse",
+  "toolVersion": "13.6.0",
+  "urlBase": "http://127.0.0.1:4173",
+  "pages": {
+    "home": "/",
+    "detail": "/detail?id=042"
+  },
+  "profiles": {
+    "desktop": { "preset": "desktop", "viewport": "1440x900" },
+    "mobile": { "formFactor": "mobile", "screen": "390x844", "deviceScaleFactor": 2 }
+  },
+  "runsPerCombination": 3,
+  "categories": ["performance", "accessibility", "best-practices", "seo"],
+  "mockScenario": "success",
+  "buildCommand": "npm.cmd run build",
+  "serverCommand": "npm.cmd run preview -- --host 127.0.0.1 --port 4173"
+}
